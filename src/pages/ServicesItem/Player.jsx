@@ -19,13 +19,13 @@ export default function Player({ item }) {
             </div>
             <div className="framer-10v4mlj" data-framer-name="Platforms">
               <div className="framer-6lr4v-container">
-                <PlatformButton href={item.spotify} icon="framer-DzuGK" label="WhatsApp" />
+                <PlatformButton href={item.spotify} icon="hps-icon hps-icon-whatsapp" label="WhatsApp" />
               </div>
               <div className="framer-1szpqd3-container">
-                <PlatformButton href={item.apple} icon="framer-DzSTT" label="Google Maps" />
+                <PlatformButton href={item.apple} icon="hps-icon hps-icon-maps" label="Google Maps" />
               </div>
               <div className="framer-12tg79-container">
-                <PlatformButton href={item.youtube} icon="framer-ZZge8" label="Instagram" />
+                <PlatformButton href={item.youtube} icon="hps-icon hps-icon-instagram" label="Instagram" />
               </div>
             </div>
           </div>

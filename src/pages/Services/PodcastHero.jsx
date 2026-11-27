@@ -20,7 +20,7 @@ export default function PodcastHero() {
                 <div className="ssr-variant">
                   <div className="framer-pwauih-container">
                     <a className="framer-aNkqk framer-Xehb0 framer-1epunmg framer-v-1epunmg framer-2scorn" data-border="true" data-framer-name="Default" href="https://wa.me/447404902708" target="_blank" style={{"--border-bottom-width": "1px", "--border-color": "var(--token-toABmSU45)", "--border-left-width": "1px", "--border-right-width": "1px", "--border-style": "solid", "--border-top-width": "1px", backgroundColor: "var(--token-W3E87PSnA)", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
-                      <div className="framer-DzuGK framer-1wdag8l" style={{"--t829wi": "rgb(0, 0, 0)"}} />
+                      <div className="hps-icon hps-icon-whatsapp framer-1wdag8l" style={{"--t829wi": "rgb(0, 0, 0)"}} />
                       <div className="framer-16yfa8w" data-framer-name="Label" data-framer-component-type="RichTextContainer" style={{"--extracted-1w3ko1f": "var(--token-KYsHHQoL6)", "--extracted-r6o4lv": "var(--token-KYsHHQoL6)", transform: "none"}}>
                         <p className="framer-text framer-styles-preset-ot7c88" data-styles-preset="qDolFab3N" dir="auto" style={{"--framer-text-color": "var(--extracted-r6o4lv, var(--token-KYsHHQoL6))"}}>
                           <span className="framer-text" style={{"--framer-text-color": "var(--extracted-1w3ko1f, var(--token-KYsHHQoL6))"}}>
@@ -34,7 +34,7 @@ export default function PodcastHero() {
                 <div className="ssr-variant">
                   <div className="framer-kendaj-container">
                     <a className="framer-aNkqk framer-Xehb0 framer-1epunmg framer-v-1epunmg framer-2scorn" data-border="true" data-framer-name="Default" href="https://www.google.com/maps/search/?api=1&query=67+Plashet+Road+London+E13+0QA" target="_blank" style={{"--border-bottom-width": "1px", "--border-color": "var(--token-toABmSU45)", "--border-left-width": "1px", "--border-right-width": "1px", "--border-style": "solid", "--border-top-width": "1px", backgroundColor: "var(--token-W3E87PSnA)", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
-                      <div className="framer-DzSTT framer-1wdag8l" style={{"--t829wi": "rgb(0, 0, 0)"}} />
+                      <div className="hps-icon hps-icon-maps framer-1wdag8l" style={{"--t829wi": "rgb(0, 0, 0)"}} />
                       <div className="framer-16yfa8w" data-framer-name="Label" data-framer-component-type="RichTextContainer" style={{"--extracted-1w3ko1f": "var(--token-KYsHHQoL6)", "--extracted-r6o4lv": "var(--token-KYsHHQoL6)", transform: "none"}}>
                         <p className="framer-text framer-styles-preset-ot7c88" data-styles-preset="qDolFab3N" dir="auto" style={{"--framer-text-color": "var(--extracted-r6o4lv, var(--token-KYsHHQoL6))"}}>
                           <span className="framer-text" style={{"--framer-text-color": "var(--extracted-1w3ko1f, var(--token-KYsHHQoL6))"}}>
@@ -48,7 +48,7 @@ export default function PodcastHero() {
                 <div className="ssr-variant">
                   <div className="framer-1aq5ht9-container">
                     <a className="framer-aNkqk framer-Xehb0 framer-1epunmg framer-v-1epunmg framer-2scorn" data-border="true" data-framer-name="Default" href="https://www.instagram.com/hairpatchlondon/" target="_blank" style={{"--border-bottom-width": "1px", "--border-color": "var(--token-toABmSU45)", "--border-left-width": "1px", "--border-right-width": "1px", "--border-style": "solid", "--border-top-width": "1px", backgroundColor: "var(--token-W3E87PSnA)", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
-                      <div className="framer-ZZge8 framer-1wdag8l" style={{"--t829wi": "rgb(0, 0, 0)"}} />
+                      <div className="hps-icon hps-icon-instagram framer-1wdag8l" style={{"--t829wi": "rgb(0, 0, 0)"}} />
                       <div className="framer-16yfa8w" data-framer-name="Label" data-framer-component-type="RichTextContainer" style={{"--extracted-1w3ko1f": "var(--token-KYsHHQoL6)", "--extracted-r6o4lv": "var(--token-KYsHHQoL6)", transform: "none"}}>
                         <p className="framer-text framer-styles-preset-ot7c88" data-styles-preset="qDolFab3N" dir="auto" style={{"--framer-text-color": "var(--extracted-r6o4lv, var(--token-KYsHHQoL6))"}}>
                           <span className="framer-text" style={{"--framer-text-color": "var(--extracted-1w3ko1f, var(--token-KYsHHQoL6))"}}>
