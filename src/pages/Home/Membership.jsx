@@ -1,5 +1,5 @@
 import { motion } from 'motion/react'
-import { reveal } from '@/lib/motion.js'
+import { reveal, revealDelayed } from '@/lib/motion.js'
 import FLink from '@/components/FLink.jsx'
 
 export default function Membership() {
@@ -19,7 +19,7 @@ export default function Membership() {
               </p>
             </div>
           </motion.div>
-          <motion.div className="framer-5zgjn2" data-framer-name="Plans" {...reveal}>
+          <motion.div className="framer-5zgjn2" data-framer-name="Plans" {...revealDelayed}>
             <div className="ssr-variant hidden-1gwsp8u hidden-b4t1dv">
               <div className="framer-wgt154-container">
                 <div className="framer-DpxGw framer-Xehb0 framer-ksQnk framer-byerL framer-5qo0lt framer-v-5qo0lt" data-framer-name="Light" style={{backgroundColor: "var(--token-RQKVQIJ2l)", height: "100%", width: "100%", borderBottomLeftRadius: "24px", borderBottomRightRadius: "24px", borderTopLeftRadius: "24px", borderTopRightRadius: "24px"}}>

@@ -1,1 +1,155 @@
 /* app-level additions on top of the converted Framer styles */
+
+/* ------------------------------------------------------------------------------------
+ * Button hover states (Framer drives these with JS variants; tween 0.25s [.44,0,.56,1]).
+ * The "Hover fill" layer's mask goes from a transparent to an opaque gradient, i.e. it
+ * fades in; that is reproduced with opacity because mask images don't transition.
+ * ---------------------------------------------------------------------------------- */
+.framer-N1maN,
+.framer-2TkG7 {
+  transition: background-color 0.25s cubic-bezier(0.44, 0, 0.56, 1), opacity 0.25s cubic-bezier(0.44, 0, 0.56, 1);
+}
+.framer-N1maN > [data-framer-name="Hover fill"],
+.framer-2TkG7 > [data-framer-name="Hover fill"] {
+  -webkit-mask: none !important;
+  mask: none !important;
+  opacity: 0;
+  transition: opacity 0.25s cubic-bezier(0.44, 0, 0.56, 1);
+}
+.framer-N1maN .framer-text {
+  transition: color 0.25s cubic-bezier(0.44, 0, 0.56, 1);
+}
+@media (hover: hover) {
+  /* Button (Accent / Ink / Outline / Outline on dark) */
+  .framer-N1maN:hover > [data-framer-name="Hover fill"] {
+    opacity: 1;
+  }
+  .framer-N1maN.framer-v-zozd6u:hover {
+    background-color: var(--token-Uw1kw2HWK) !important;
+  }
+  .framer-N1maN.framer-v-17zqk9:hover > .framer-1ckuksv {
+    --extracted-1w3ko1f: var(--token-z4ZKBbViq) !important;
+    --extracted-r6o4lv: var(--token-z4ZKBbViq) !important;
+  }
+  /* Submit button: hover only applies to its Default variant */
+  .framer-2TkG7[data-framer-name="Default"]:hover {
+    background-color: var(--token-Uw1kw2HWK) !important;
+  }
+  .framer-2TkG7[data-framer-name="Default"]:hover > [data-framer-name="Hover fill"] {
+    opacity: 1;
+  }
+}
+
+/* Submit button variants while a booking form is submitted (see useBookingFormSubmit). */
+.framer-2TkG7[data-framer-name="Sending"] {
+  background-color: var(--token-Uw1kw2HWK) !important;
+  opacity: 0.8 !important;
+}
+.framer-2TkG7[data-framer-name="Sent"] {
+  background-color: var(--token-KYsHHQoL6) !important;
+}
+
+/* ------------------------------------------------------------------------------------
+ * "Copy email" code component (see useCopyEmailButtons). Light look: the status pill
+ * darkens on hover and turns accent when copied. On-dark look: the button tints on hover.
+ * ---------------------------------------------------------------------------------- */
+button[aria-label^="Copy "]:not([data-look="on-dark"]):hover > span[aria-live] {
+  background: var(--token-toABmSU45, #e7e8eb) !important;
+}
+button[data-copied]:not([data-look="on-dark"]) > span[aria-live] {
+  background: var(--token-KGebfkxZB, #cc3e0e) !important;
+  color: #fff !important;
+}
+button[data-look="on-dark"]:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+button:is([aria-label^="Copy "], [data-copied]):focus-visible {
+  outline: 2px solid var(--token-HEAoiLlTm, #ff5a1f) !important;
+}
+
+/* ------------------------------------------------------------------------------------
+ * Component styles Framer only injects at runtime (not in the SSR stylesheet).
+ * ---------------------------------------------------------------------------------- */
+
+/* X Mark icon (phone nav "Close menu", booking pop-up close) */
+.framer-96y8z {
+  --x-mark: url('data:image/svg+xml,<svg display="block" role="presentation" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M 0 12 L 12 0 M 0 0 L 12 12" fill="transparent" height="12px" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke="black" transform="translate(6 6)" width="12px"/></svg>') alpha no-repeat center / auto;
+  -webkit-mask: var(--x-mark);
+  mask: var(--x-mark);
+  aspect-ratio: 1;
+  background-color: var(--szd5nr);
+  width: 24px;
+}
+
+/* Subscribe pop-up (booking pop-up opened from the nav) */
+.framer-t6onb.framer-1se6b8e {
+  align-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 20px;
+  height: min-content;
+  justify-content: flex-start;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 40px;
+  position: relative;
+  width: 520px;
+  will-change: var(--framer-will-change-override, transform);
+}
+.framer-t6onb .framer-pfod61 {
+  align-content: center;
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 0;
+  height: 40px;
+  justify-content: center;
+  padding: 0;
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  width: 40px;
+  z-index: 2;
+}
+.framer-t6onb .framer-1qfik6j {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: 16px;
+}
+.framer-t6onb .framer-146ttc0 {
+  flex: none;
+  height: 40px;
+  position: relative;
+  width: 44px;
+}
+.framer-t6onb .framer-1un2wf9 {
+  --framer-text-wrap-override: balance;
+  flex: none;
+  height: auto;
+  position: relative;
+  width: 100%;
+}
+.framer-t6onb .framer-1otdoh7 {
+  --framer-text-wrap-override: pretty;
+  flex: none;
+  height: auto;
+  position: relative;
+  width: 100%;
+}
+.framer-t6onb .framer-13djofr-container {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: 100%;
+}
+.framer-t6onb .framer-jcvbbr-container {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: auto;
+}

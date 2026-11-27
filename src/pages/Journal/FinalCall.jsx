@@ -2,15 +2,15 @@
 export default function FinalCall() {
   return (
     <>
-      <div className="framer-ysqaor" data-framer-name="Final call">
-        <div className="framer-1xayhew" data-framer-name="Container">
-          <div className="ssr-variant hidden-1l87adt hidden-18ds9m6">
-            <div className="framer-14kzwtk-container">
+      <div className="framer-12h2kkw" data-framer-name="Final call">
+        <div className="framer-1nyjqlo" data-framer-name="Container">
+          <div className="ssr-variant hidden-1r33j7e hidden-15ed6oo">
+            <div className="framer-613igd-container">
               <div className="framer-ciolS framer-Jsby8 framer-cwMQM framer-vb9w8u framer-v-vb9w8u" data-framer-name="Desktop" style={{backgroundColor: "var(--token-RQKVQIJ2l)", width: "100%", borderBottomLeftRadius: "32px", borderBottomRightRadius: "32px", borderTopLeftRadius: "32px", borderTopRightRadius: "32px"}}>
                 <div className="framer-1r8ydeq" data-framer-name="Copy">
                   <div className="framer-w5k3ag" data-framer-name="Headline" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
                     <h2 className="framer-text framer-styles-preset-1ff8oje" data-styles-preset="pWgNsfC4a" dir="auto">
-                      Book your free consultation
+                      Book a free visit
                     </h2>
                   </div>
                   <div className="framer-1h7w9nx" data-framer-name="Subline" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
@@ -84,22 +84,22 @@ export default function FinalCall() {
                         <div className="framer-zrf1ae" data-framer-name="Faces">
                           <div className="framer-8covy5" data-border="true" data-framer-name="Face 1" style={{"--border-bottom-width": "2px", "--border-color": "var(--token-W3E87PSnA)", "--border-left-width": "2px", "--border-right-width": "2px", "--border-style": "solid", "--border-top-width": "2px", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
                             <div style={{position: "absolute", borderRadius: "inherit", cornerShape: "inherit", top: "0", right: "0", bottom: "0", left: "0"}} data-framer-background-image-wrapper="true">
-                              <img decoding="async" loading="lazy" width="192" height="240" src="/img/client-men2.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
+                              <img decoding="async" width="192" height="240" src="/img/client-men2.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
                             </div>
                           </div>
                           <div className="framer-pno2pm" data-border="true" data-framer-name="Face 2" style={{"--border-bottom-width": "2px", "--border-color": "var(--token-W3E87PSnA)", "--border-left-width": "2px", "--border-right-width": "2px", "--border-style": "solid", "--border-top-width": "2px", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
                             <div style={{position: "absolute", borderRadius: "inherit", cornerShape: "inherit", top: "0", right: "0", bottom: "0", left: "0"}} data-framer-background-image-wrapper="true">
-                              <img decoding="async" loading="lazy" width="192" height="240" src="/img/client-men8.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
+                              <img decoding="async" width="192" height="240" src="/img/client-men8.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
                             </div>
                           </div>
                           <div className="framer-42ls2l" data-border="true" data-framer-name="Face 3" style={{"--border-bottom-width": "2px", "--border-color": "var(--token-W3E87PSnA)", "--border-left-width": "2px", "--border-right-width": "2px", "--border-style": "solid", "--border-top-width": "2px", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
                             <div style={{position: "absolute", borderRadius: "inherit", cornerShape: "inherit", top: "0", right: "0", bottom: "0", left: "0"}} data-framer-background-image-wrapper="true">
-                              <img decoding="async" loading="lazy" width="240" height="240" src="/img/client-men7.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
+                              <img decoding="async" width="240" height="240" src="/img/client-men7.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
                             </div>
                           </div>
                           <div className="framer-1t69xwe" data-border="true" data-framer-name="Face 4" style={{"--border-bottom-width": "2px", "--border-color": "var(--token-W3E87PSnA)", "--border-left-width": "2px", "--border-right-width": "2px", "--border-style": "solid", "--border-top-width": "2px", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
                             <div style={{position: "absolute", borderRadius: "inherit", cornerShape: "inherit", top: "0", right: "0", bottom: "0", left: "0"}} data-framer-background-image-wrapper="true">
-                              <img decoding="async" loading="lazy" width="192" height="240" src="/img/client-homepage.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
+                              <img decoding="async" width="192" height="240" src="/img/client-homepage.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
                             </div>
                           </div>
                         </div>
@@ -127,13 +127,13 @@ export default function FinalCall() {
               </div>
             </div>
           </div>
-          <div className="ssr-variant hidden-1wmf3a hidden-18ds9m6">
-            <div className="framer-14kzwtk-container">
+          <div className="ssr-variant hidden-1jozf9p hidden-15ed6oo">
+            <div className="framer-613igd-container">
               <div className="framer-ciolS framer-Jsby8 framer-cwMQM framer-vb9w8u framer-v-pxxfie" data-framer-name="Tablet" style={{backgroundColor: "var(--token-RQKVQIJ2l)", width: "100%", borderBottomLeftRadius: "32px", borderBottomRightRadius: "32px", borderTopLeftRadius: "32px", borderTopRightRadius: "32px"}}>
                 <div className="framer-1r8ydeq" data-framer-name="Copy">
                   <div className="framer-w5k3ag" data-framer-name="Headline" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
                     <h2 className="framer-text framer-styles-preset-1ff8oje" data-styles-preset="pWgNsfC4a" dir="auto">
-                      Book your free consultation
+                      Book a free visit
                     </h2>
                   </div>
                   <div className="framer-1h7w9nx" data-framer-name="Subline" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
@@ -207,22 +207,22 @@ export default function FinalCall() {
                         <div className="framer-zrf1ae" data-framer-name="Faces">
                           <div className="framer-8covy5" data-border="true" data-framer-name="Face 1" style={{"--border-bottom-width": "2px", "--border-color": "var(--token-W3E87PSnA)", "--border-left-width": "2px", "--border-right-width": "2px", "--border-style": "solid", "--border-top-width": "2px", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
                             <div style={{position: "absolute", borderRadius: "inherit", cornerShape: "inherit", top: "0", right: "0", bottom: "0", left: "0"}} data-framer-background-image-wrapper="true">
-                              <img decoding="async" loading="lazy" width="192" height="240" src="/img/client-men2.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
+                              <img decoding="async" width="192" height="240" src="/img/client-men2.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
                             </div>
                           </div>
                           <div className="framer-pno2pm" data-border="true" data-framer-name="Face 2" style={{"--border-bottom-width": "2px", "--border-color": "var(--token-W3E87PSnA)", "--border-left-width": "2px", "--border-right-width": "2px", "--border-style": "solid", "--border-top-width": "2px", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
                             <div style={{position: "absolute", borderRadius: "inherit", cornerShape: "inherit", top: "0", right: "0", bottom: "0", left: "0"}} data-framer-background-image-wrapper="true">
-                              <img decoding="async" loading="lazy" width="192" height="240" src="/img/client-men8.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
+                              <img decoding="async" width="192" height="240" src="/img/client-men8.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
                             </div>
                           </div>
                           <div className="framer-42ls2l" data-border="true" data-framer-name="Face 3" style={{"--border-bottom-width": "2px", "--border-color": "var(--token-W3E87PSnA)", "--border-left-width": "2px", "--border-right-width": "2px", "--border-style": "solid", "--border-top-width": "2px", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
                             <div style={{position: "absolute", borderRadius: "inherit", cornerShape: "inherit", top: "0", right: "0", bottom: "0", left: "0"}} data-framer-background-image-wrapper="true">
-                              <img decoding="async" loading="lazy" width="240" height="240" src="/img/client-men7.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
+                              <img decoding="async" width="240" height="240" src="/img/client-men7.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
                             </div>
                           </div>
                           <div className="framer-1t69xwe" data-border="true" data-framer-name="Face 4" style={{"--border-bottom-width": "2px", "--border-color": "var(--token-W3E87PSnA)", "--border-left-width": "2px", "--border-right-width": "2px", "--border-style": "solid", "--border-top-width": "2px", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
                             <div style={{position: "absolute", borderRadius: "inherit", cornerShape: "inherit", top: "0", right: "0", bottom: "0", left: "0"}} data-framer-background-image-wrapper="true">
-                              <img decoding="async" loading="lazy" width="192" height="240" src="/img/client-homepage.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
+                              <img decoding="async" width="192" height="240" src="/img/client-homepage.jpg" alt="" style={{display: "block", width: "100%", height: "100%", borderRadius: "inherit", cornerShape: "inherit", objectPosition: "center", objectFit: "cover"}} />
                             </div>
                           </div>
                         </div>
@@ -250,13 +250,13 @@ export default function FinalCall() {
               </div>
             </div>
           </div>
-          <div className="ssr-variant hidden-1wmf3a hidden-1l87adt">
-            <div className="framer-14kzwtk-container">
+          <div className="ssr-variant hidden-1jozf9p hidden-1r33j7e">
+            <div className="framer-613igd-container">
               <div className="framer-ciolS framer-Jsby8 framer-cwMQM framer-vb9w8u framer-v-tukfj2" data-framer-name="Phone" style={{backgroundColor: "var(--token-RQKVQIJ2l)", width: "100%", borderBottomLeftRadius: "28px", borderBottomRightRadius: "28px", borderTopLeftRadius: "28px", borderTopRightRadius: "28px"}}>
                 <div className="framer-1r8ydeq" data-framer-name="Copy">
                   <div className="framer-w5k3ag" data-framer-name="Headline" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
                     <h2 className="framer-text framer-styles-preset-1ff8oje" data-styles-preset="pWgNsfC4a" dir="auto">
-                      Book your free consultation
+                      Book a free visit
                     </h2>
                   </div>
                   <div className="framer-1h7w9nx" data-framer-name="Subline" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>

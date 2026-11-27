@@ -1,4 +1,5 @@
 import FLink from '@/components/FLink.jsx'
+import Counter from '@/components/features/Counter.jsx'
 
 export default function AboutTheWriter() {
   return (
@@ -37,9 +38,7 @@ export default function AboutTheWriter() {
                     <div className="framer-fIbrx framer-gpMse framer-Jsby8 framer-ksQnk framer-Xehb0 framer-1a7tssx framer-v-1a7tssx" data-framer-name="Default" style={{backgroundColor: "var(--token-RQKVQIJ2l)", height: "100%", width: "100%", borderBottomLeftRadius: "18px", borderBottomRightRadius: "18px", borderTopLeftRadius: "18px", borderTopRightRadius: "18px"}}>
                       <div className="framer-oaa5i" data-framer-name="Value" data-framer-component-type="RichTextContainer" style={{"--extracted-1k2zljd": "var(--variable-reference-mJ5TqAZwF-NkGHEfRNe)", "--extracted-a0htzi": "var(--variable-reference-mJ5TqAZwF-NkGHEfRNe)", "--variable-reference-mJ5TqAZwF-NkGHEfRNe": "var(--token-KYsHHQoL6)", fontVariantNumeric: "tabular-nums", transform: "none"}}>
                         <h3 className="framer-text framer-styles-preset-15667mh" data-styles-preset="fdQg8u11h" dir="auto" style={{"--framer-text-color": "var(--extracted-a0htzi, var(--variable-reference-mJ5TqAZwF-NkGHEfRNe))"}}>
-                          <span className="framer-text" style={{"--framer-text-color": "var(--extracted-1k2zljd, var(--variable-reference-mJ5TqAZwF-NkGHEfRNe))"}}>
-                            4.9
-                          </span>
+                          <Counter as="span" className="framer-text" style={{"--framer-text-color": "var(--extracted-1k2zljd, var(--variable-reference-mJ5TqAZwF-NkGHEfRNe))"}} value="4.9" />
                         </h3>
                       </div>
                       <div className="framer-17vzsop" data-framer-name="Label" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
@@ -55,9 +54,7 @@ export default function AboutTheWriter() {
                     <div className="framer-fIbrx framer-gpMse framer-Jsby8 framer-ksQnk framer-Xehb0 framer-1a7tssx framer-v-1a7tssx" data-framer-name="Default" style={{backgroundColor: "var(--token-RQKVQIJ2l)", height: "100%", width: "100%", borderBottomLeftRadius: "18px", borderBottomRightRadius: "18px", borderTopLeftRadius: "18px", borderTopRightRadius: "18px"}}>
                       <div className="framer-oaa5i" data-framer-name="Value" data-framer-component-type="RichTextContainer" style={{"--extracted-1k2zljd": "var(--variable-reference-mJ5TqAZwF-NkGHEfRNe)", "--extracted-a0htzi": "var(--variable-reference-mJ5TqAZwF-NkGHEfRNe)", "--variable-reference-mJ5TqAZwF-NkGHEfRNe": "var(--token-KYsHHQoL6)", fontVariantNumeric: "tabular-nums", transform: "none"}}>
                         <h3 className="framer-text framer-styles-preset-15667mh" data-styles-preset="fdQg8u11h" dir="auto" style={{"--framer-text-color": "var(--extracted-a0htzi, var(--variable-reference-mJ5TqAZwF-NkGHEfRNe))"}}>
-                          <span className="framer-text" style={{"--framer-text-color": "var(--extracted-1k2zljd, var(--variable-reference-mJ5TqAZwF-NkGHEfRNe))"}}>
-                            7
-                          </span>
+                          <Counter as="span" className="framer-text" style={{"--framer-text-color": "var(--extracted-1k2zljd, var(--variable-reference-mJ5TqAZwF-NkGHEfRNe))"}} value="7" />
                         </h3>
                       </div>
                       <div className="framer-17vzsop" data-framer-name="Label" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
@@ -73,9 +70,7 @@ export default function AboutTheWriter() {
                     <div className="framer-fIbrx framer-gpMse framer-Jsby8 framer-ksQnk framer-Xehb0 framer-1a7tssx framer-v-1a7tssx" data-framer-name="Default" style={{backgroundColor: "var(--token-RQKVQIJ2l)", height: "100%", width: "100%", borderBottomLeftRadius: "18px", borderBottomRightRadius: "18px", borderTopLeftRadius: "18px", borderTopRightRadius: "18px"}}>
                       <div className="framer-oaa5i" data-framer-name="Value" data-framer-component-type="RichTextContainer" style={{"--extracted-1k2zljd": "var(--variable-reference-mJ5TqAZwF-NkGHEfRNe)", "--extracted-a0htzi": "var(--variable-reference-mJ5TqAZwF-NkGHEfRNe)", "--variable-reference-mJ5TqAZwF-NkGHEfRNe": "var(--token-KYsHHQoL6)", fontVariantNumeric: "tabular-nums", transform: "none"}}>
                         <h3 className="framer-text framer-styles-preset-15667mh" data-styles-preset="fdQg8u11h" dir="auto" style={{"--framer-text-color": "var(--extracted-a0htzi, var(--variable-reference-mJ5TqAZwF-NkGHEfRNe))"}}>
-                          <span className="framer-text" style={{"--framer-text-color": "var(--extracted-1k2zljd, var(--variable-reference-mJ5TqAZwF-NkGHEfRNe))"}}>
-                            18
-                          </span>
+                          <Counter as="span" className="framer-text" style={{"--framer-text-color": "var(--extracted-1k2zljd, var(--variable-reference-mJ5TqAZwF-NkGHEfRNe))"}} value="29" />
                         </h3>
                       </div>
                       <div className="framer-17vzsop" data-framer-name="Label" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>

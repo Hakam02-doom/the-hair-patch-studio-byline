@@ -1,3 +1,43 @@
+import LegalSection from '@/components/pages/LegalSection.jsx'
+import LegalContents from '@/components/pages/LegalContents.jsx'
+import { legalHeadingId } from '@/components/pages/legal.js'
+
+// Each section is a Framer "Legal section" inside its #anchor wrapper.
+const SECTIONS = [
+  {
+    anchor: { id: "collects", className: "framer-1mrigjg", name: "Anchor collects" },
+    container: "framer-1wbiaii-container",
+    title: "What this site collects",
+    text: "Only basic visit data: the page you opened, your browser and a rough location from your IP address. No accounts, and no forms that store your details here.",
+  },
+  {
+    anchor: { id: "subscribing", className: "framer-a0h02e", name: "Anchor subscribing" },
+    container: "framer-2mla10-container",
+    title: "Booking",
+    text: "The booking form opens an email or WhatsApp message to the studio. We use your details only to arrange your visit and never share them.",
+  },
+  {
+    anchor: { id: "analytics", className: "framer-qkkovw", name: "Anchor analytics" },
+    container: "framer-qq1thw-container",
+    title: "Analytics",
+    text: "Visits are counted with privacy-friendly analytics that don't follow you to other sites or build a profile of you.",
+  },
+  {
+    anchor: { id: "cookies", className: "framer-14k8c45", name: "Anchor cookies" },
+    container: "framer-yfaklw-container",
+    title: "Cookies",
+    text: "The site only uses cookies it needs to work. Links to WhatsApp, Instagram or Google Maps are covered by their own policies.",
+  },
+  {
+    anchor: { id: "rights", className: "framer-1y7itc5", name: "Anchor rights" },
+    container: "framer-1r77jds-container",
+    title: "Your rights",
+    text: "You can ask what we hold about you, and ask us to correct it or delete it. Email us and we will act on it promptly.",
+  },
+]
+
+// "On this page" lists the section headings in order.
+const CONTENTS = SECTIONS.map((s) => ({ id: legalHeadingId(s.title), text: s.title }))
 
 export default function LegalBody() {
   return (
@@ -13,7 +53,7 @@ export default function LegalBody() {
               </p>
             </div>
             <div className="framer-zd5uko-container">
-              <nav aria-label="On this page" style={{width: "100%", display: "flex", flexDirection: "column", gap: "4px"}} />
+              <LegalContents items={CONTENTS} style={{width: "100%"}} />
             </div>
           </div>
           <div className="framer-1y8y6hz" data-framer-name="Text">
@@ -50,96 +90,7 @@ export default function LegalBody() {
               </div>
             </div>
             <div className="framer-1wxmkij" data-framer-name="Sections">
-              <div className="framer-1mrigjg" data-framer-name="Anchor collects" id="collects">
-                <div className="ssr-variant">
-                  <div className="framer-1wbiaii-container">
-                    <div className="framer-zWL5l framer-gpMse framer-6sMwG framer-ecclb4 framer-v-ecclb4" data-framer-name="Default" style={{backgroundColor: "var(--token-W3E87PSnA)", width: "100%"}}>
-                      <div className="framer-crhu54" data-framer-name="Title" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <h3 className="framer-text framer-styles-preset-15667mh" data-styles-preset="fdQg8u11h" dir="auto">
-                          What this site collects
-                        </h3>
-                      </div>
-                      <div className="framer-5a91jd" data-framer-name="Text" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <p className="framer-text framer-styles-preset-1uujgho" data-styles-preset="zz3tC3WUn" dir="auto">
-                          Only basic visit data: the page you opened, your browser and a rough location from your IP address. No accounts, and no forms that store your details here.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="framer-a0h02e" data-framer-name="Anchor subscribing" id="subscribing">
-                <div className="ssr-variant">
-                  <div className="framer-2mla10-container">
-                    <div className="framer-zWL5l framer-gpMse framer-6sMwG framer-ecclb4 framer-v-ecclb4" data-framer-name="Default" style={{backgroundColor: "var(--token-W3E87PSnA)", width: "100%"}}>
-                      <div className="framer-crhu54" data-framer-name="Title" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <h3 className="framer-text framer-styles-preset-15667mh" data-styles-preset="fdQg8u11h" dir="auto">
-                          Booking
-                        </h3>
-                      </div>
-                      <div className="framer-5a91jd" data-framer-name="Text" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <p className="framer-text framer-styles-preset-1uujgho" data-styles-preset="zz3tC3WUn" dir="auto">
-                          The booking form opens an email or WhatsApp message to the studio. We use your details only to arrange your visit and never share them.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="framer-qkkovw" data-framer-name="Anchor analytics" id="analytics">
-                <div className="ssr-variant">
-                  <div className="framer-qq1thw-container">
-                    <div className="framer-zWL5l framer-gpMse framer-6sMwG framer-ecclb4 framer-v-ecclb4" data-framer-name="Default" style={{backgroundColor: "var(--token-W3E87PSnA)", width: "100%"}}>
-                      <div className="framer-crhu54" data-framer-name="Title" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <h3 className="framer-text framer-styles-preset-15667mh" data-styles-preset="fdQg8u11h" dir="auto">
-                          Analytics
-                        </h3>
-                      </div>
-                      <div className="framer-5a91jd" data-framer-name="Text" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <p className="framer-text framer-styles-preset-1uujgho" data-styles-preset="zz3tC3WUn" dir="auto">
-                          Visits are counted with privacy-friendly analytics that don't follow you to other sites or build a profile of you.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="framer-14k8c45" data-framer-name="Anchor cookies" id="cookies">
-                <div className="ssr-variant">
-                  <div className="framer-yfaklw-container">
-                    <div className="framer-zWL5l framer-gpMse framer-6sMwG framer-ecclb4 framer-v-ecclb4" data-framer-name="Default" style={{backgroundColor: "var(--token-W3E87PSnA)", width: "100%"}}>
-                      <div className="framer-crhu54" data-framer-name="Title" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <h3 className="framer-text framer-styles-preset-15667mh" data-styles-preset="fdQg8u11h" dir="auto">
-                          Cookies
-                        </h3>
-                      </div>
-                      <div className="framer-5a91jd" data-framer-name="Text" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <p className="framer-text framer-styles-preset-1uujgho" data-styles-preset="zz3tC3WUn" dir="auto">
-                          The site only uses cookies it needs to work. Links to WhatsApp, Instagram or Google Maps are covered by their own policies.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="framer-1y7itc5" data-framer-name="Anchor rights" id="rights">
-                <div className="ssr-variant">
-                  <div className="framer-1r77jds-container">
-                    <div className="framer-zWL5l framer-gpMse framer-6sMwG framer-ecclb4 framer-v-ecclb4" data-framer-name="Default" style={{backgroundColor: "var(--token-W3E87PSnA)", width: "100%"}}>
-                      <div className="framer-crhu54" data-framer-name="Title" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <h3 className="framer-text framer-styles-preset-15667mh" data-styles-preset="fdQg8u11h" dir="auto">
-                          Your rights
-                        </h3>
-                      </div>
-                      <div className="framer-5a91jd" data-framer-name="Text" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <p className="framer-text framer-styles-preset-1uujgho" data-styles-preset="zz3tC3WUn" dir="auto">
-                          You can ask what we hold about you, and ask us to correct it or delete it. Email us and we will act on it promptly.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              {SECTIONS.map((section) => <LegalSection key={section.anchor.id} section={section} />)}
             </div>
             <div className="framer-zalkrt" data-framer-name="Anchor contact" id="contact">
               <div className="ssr-variant hidden-kxih0f">

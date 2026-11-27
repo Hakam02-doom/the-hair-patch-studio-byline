@@ -10,7 +10,7 @@ export default function FinalCall() {
                 <div className="framer-1r8ydeq" data-framer-name="Copy">
                   <div className="framer-w5k3ag" data-framer-name="Headline" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
                     <h2 className="framer-text framer-styles-preset-1ff8oje" data-styles-preset="pWgNsfC4a" dir="auto">
-                      Book your free consultation
+                      Book a free visit
                     </h2>
                   </div>
                   <div className="framer-1h7w9nx" data-framer-name="Subline" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
@@ -133,7 +133,7 @@ export default function FinalCall() {
                 <div className="framer-1r8ydeq" data-framer-name="Copy">
                   <div className="framer-w5k3ag" data-framer-name="Headline" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
                     <h2 className="framer-text framer-styles-preset-1ff8oje" data-styles-preset="pWgNsfC4a" dir="auto">
-                      Book your free consultation
+                      Book a free visit
                     </h2>
                   </div>
                   <div className="framer-1h7w9nx" data-framer-name="Subline" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
@@ -256,7 +256,7 @@ export default function FinalCall() {
                 <div className="framer-1r8ydeq" data-framer-name="Copy">
                   <div className="framer-w5k3ag" data-framer-name="Headline" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
                     <h2 className="framer-text framer-styles-preset-1ff8oje" data-styles-preset="pWgNsfC4a" dir="auto">
-                      Book your free consultation
+                      Book a free visit
                     </h2>
                   </div>
                   <div className="framer-1h7w9nx" data-framer-name="Subline" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>

@@ -1,0 +1,13 @@
+/* Transitions for Framer variant changes that are driven by a class swap
+   (Framer animates these as layout transitions). */
+
+/* Episode player: play button grows 88px -> 96px while the cover is hovered. */
+.framer-64xur .framer-kjowfw {
+  transition: width 0.25s cubic-bezier(0.44, 0, 0.56, 1), height 0.25s cubic-bezier(0.44, 0, 0.56, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .framer-64xur .framer-kjowfw {
+    transition: none;
+  }
+}

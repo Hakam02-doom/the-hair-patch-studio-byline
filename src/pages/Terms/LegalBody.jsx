@@ -1,3 +1,43 @@
+import LegalSection from '@/components/pages/LegalSection.jsx'
+import LegalContents from '@/components/pages/LegalContents.jsx'
+import { legalHeadingId } from '@/components/pages/legal.js'
+
+// Each section is a Framer "Legal section" inside its #anchor wrapper.
+const SECTIONS = [
+  {
+    anchor: { id: "using", className: "framer-1nrnnnp", name: "Anchor using" },
+    container: "framer-3r3o7x-container",
+    title: "Using this site",
+    text: "This site holds The Hair Patch Studio's guides and service pages. You can read them, link to them and share them. Please don't scrape them, copy them in bulk or use them to train software without asking first.",
+  },
+  {
+    anchor: { id: "subscriptions", className: "framer-178g1hv", name: "Anchor subscriptions" },
+    container: "framer-gqqi2k-container",
+    title: "Appointments",
+    text: "Booking requests sent from this site reach the studio by email or WhatsApp. Prices, appointments and any changes are agreed with you directly. This site never takes payment details.",
+  },
+  {
+    anchor: { id: "content", className: "framer-60klcs", name: "Anchor content" },
+    container: "framer-74gt95-container",
+    title: "Content and sharing",
+    text: "The writing, photos and illustrations belong to The Hair Patch Studio unless noted. Quote a few lines with a link back anytime. To republish a whole guide, email us first.",
+  },
+  {
+    anchor: { id: "links", className: "framer-8zy5cv", name: "Anchor links" },
+    container: "framer-twvtk-container",
+    title: "Links to other sites",
+    text: "Pages link to WhatsApp, Instagram and Google Maps. Those sites have their own terms, and we're not responsible for what they publish.",
+  },
+  {
+    anchor: { id: "changes", className: "framer-4eusw9", name: "Anchor changes" },
+    container: "framer-5eq338-container",
+    title: "Changes",
+    text: "If these terms change, the date at the top changes too. Big changes get a note on this page.",
+  },
+]
+
+// "On this page" lists the section headings in order.
+const CONTENTS = SECTIONS.map((s) => ({ id: legalHeadingId(s.title), text: s.title }))
 
 export default function LegalBody() {
   return (
@@ -13,7 +53,7 @@ export default function LegalBody() {
               </p>
             </div>
             <div className="framer-15caq7o-container">
-              <nav aria-label="On this page" style={{width: "100%", display: "flex", flexDirection: "column", gap: "4px"}} />
+              <LegalContents items={CONTENTS} style={{width: "100%"}} />
             </div>
           </div>
           <div className="framer-whvvwj" data-framer-name="Text">
@@ -50,96 +90,7 @@ export default function LegalBody() {
               </div>
             </div>
             <div className="framer-16fy8mv" data-framer-name="Sections">
-              <div className="framer-1nrnnnp" data-framer-name="Anchor using" id="using">
-                <div className="ssr-variant">
-                  <div className="framer-3r3o7x-container">
-                    <div className="framer-zWL5l framer-gpMse framer-6sMwG framer-ecclb4 framer-v-ecclb4" data-framer-name="Default" style={{backgroundColor: "var(--token-W3E87PSnA)", width: "100%"}}>
-                      <div className="framer-crhu54" data-framer-name="Title" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <h3 className="framer-text framer-styles-preset-15667mh" data-styles-preset="fdQg8u11h" dir="auto">
-                          Using this site
-                        </h3>
-                      </div>
-                      <div className="framer-5a91jd" data-framer-name="Text" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <p className="framer-text framer-styles-preset-1uujgho" data-styles-preset="zz3tC3WUn" dir="auto">
-                          This site holds The Hair Patch Studio's guides and service pages. You can read them, link to them and share them. Please don't scrape them, copy them in bulk or use them to train software without asking first.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="framer-178g1hv" data-framer-name="Anchor subscriptions" id="subscriptions">
-                <div className="ssr-variant">
-                  <div className="framer-gqqi2k-container">
-                    <div className="framer-zWL5l framer-gpMse framer-6sMwG framer-ecclb4 framer-v-ecclb4" data-framer-name="Default" style={{backgroundColor: "var(--token-W3E87PSnA)", width: "100%"}}>
-                      <div className="framer-crhu54" data-framer-name="Title" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <h3 className="framer-text framer-styles-preset-15667mh" data-styles-preset="fdQg8u11h" dir="auto">
-                          Appointments
-                        </h3>
-                      </div>
-                      <div className="framer-5a91jd" data-framer-name="Text" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <p className="framer-text framer-styles-preset-1uujgho" data-styles-preset="zz3tC3WUn" dir="auto">
-                          Booking requests sent from this site reach the studio by email or WhatsApp. Prices, appointments and any changes are agreed with you directly. This site never takes payment details.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="framer-60klcs" data-framer-name="Anchor content" id="content">
-                <div className="ssr-variant">
-                  <div className="framer-74gt95-container">
-                    <div className="framer-zWL5l framer-gpMse framer-6sMwG framer-ecclb4 framer-v-ecclb4" data-framer-name="Default" style={{backgroundColor: "var(--token-W3E87PSnA)", width: "100%"}}>
-                      <div className="framer-crhu54" data-framer-name="Title" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <h3 className="framer-text framer-styles-preset-15667mh" data-styles-preset="fdQg8u11h" dir="auto">
-                          Content and sharing
-                        </h3>
-                      </div>
-                      <div className="framer-5a91jd" data-framer-name="Text" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <p className="framer-text framer-styles-preset-1uujgho" data-styles-preset="zz3tC3WUn" dir="auto">
-                          The writing, photos and illustrations belong to The Hair Patch Studio unless noted. Quote a few lines with a link back anytime. To republish a whole guide, email us first.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="framer-8zy5cv" data-framer-name="Anchor links" id="links">
-                <div className="ssr-variant">
-                  <div className="framer-twvtk-container">
-                    <div className="framer-zWL5l framer-gpMse framer-6sMwG framer-ecclb4 framer-v-ecclb4" data-framer-name="Default" style={{backgroundColor: "var(--token-W3E87PSnA)", width: "100%"}}>
-                      <div className="framer-crhu54" data-framer-name="Title" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <h3 className="framer-text framer-styles-preset-15667mh" data-styles-preset="fdQg8u11h" dir="auto">
-                          Links to other sites
-                        </h3>
-                      </div>
-                      <div className="framer-5a91jd" data-framer-name="Text" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <p className="framer-text framer-styles-preset-1uujgho" data-styles-preset="zz3tC3WUn" dir="auto">
-                          Pages link to WhatsApp, Instagram and Google Maps. Those sites have their own terms, and we're not responsible for what they publish.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="framer-4eusw9" data-framer-name="Anchor changes" id="changes">
-                <div className="ssr-variant">
-                  <div className="framer-5eq338-container">
-                    <div className="framer-zWL5l framer-gpMse framer-6sMwG framer-ecclb4 framer-v-ecclb4" data-framer-name="Default" style={{backgroundColor: "var(--token-W3E87PSnA)", width: "100%"}}>
-                      <div className="framer-crhu54" data-framer-name="Title" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <h3 className="framer-text framer-styles-preset-15667mh" data-styles-preset="fdQg8u11h" dir="auto">
-                          Changes
-                        </h3>
-                      </div>
-                      <div className="framer-5a91jd" data-framer-name="Text" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                        <p className="framer-text framer-styles-preset-1uujgho" data-styles-preset="zz3tC3WUn" dir="auto">
-                          If these terms change, the date at the top changes too. Big changes get a note on this page.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+              {SECTIONS.map((section) => <LegalSection key={section.anchor.id} section={section} />)}
             </div>
             <div className="framer-kbl3u4" data-framer-name="Anchor contact" id="contact">
               <div className="ssr-variant hidden-1b4541x">

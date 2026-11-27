@@ -1,4 +1,6 @@
 import RichText from '@/components/RichText.jsx'
+import Transcript from '@/components/pages/Transcript.jsx'
+import LinkPill from '@/components/pages/LinkPill.jsx'
 
 export default function ShowNotes({ item }) {
   return (
@@ -18,24 +20,9 @@ export default function ShowNotes({ item }) {
                 </div>
                 <div className="ssr-variant">
                   <div className="framer-1coliu4-container">
-                    <div className="framer-6VjHq framer-4jFKj framer-Igmjy framer-gpMse framer-6sMwG framer-oqMXb framer-1n949qz framer-v-1n949qz" data-framer-name="Closed" style={{backgroundColor: "var(--token-RQKVQIJ2l)", width: "100%", borderBottomLeftRadius: "24px", borderBottomRightRadius: "24px", borderTopLeftRadius: "24px", borderTopRightRadius: "24px"}}>
-                      <div className="framer-1jiwo7i" data-framer-name="Window">
-                        <div className="framer-tu5k2i" data-framer-name="Transcript" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                          <RichText nodes={item.transcript} classes={{"p": "framer-text framer-styles-preset-1uujgho", "strong": "framer-text"}} />
-                        </div>
-                        <div className="framer-cm4kl5" data-framer-name="Fade" style={{background: "linear-gradient(0deg, rgb(247, 247, 245) 25%, rgba(247, 247, 245, 0) 100%)"}} />
-                      </div>
-                      <button className="framer-1emkxl1" data-framer-name="Toggle" data-highlight="true" data-reset="button" tabIndex="0" style={{backgroundColor: "var(--token-KYsHHQoL6)", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
-                        <div className="framer-12kgj8d" data-framer-name="Label" data-framer-component-type="RichTextContainer" style={{"--extracted-1w3ko1f": "var(--token-z4ZKBbViq)", "--extracted-r6o4lv": "var(--token-z4ZKBbViq)", transform: "none"}}>
-                          <p className="framer-text framer-styles-preset-1a4kbz2" data-styles-preset="pW9VJKkY0" dir="auto" style={{"--framer-text-color": "var(--extracted-r6o4lv, var(--token-z4ZKBbViq))"}}>
-                            <span className="framer-text" style={{"--framer-text-color": "var(--extracted-1w3ko1f, var(--token-z4ZKBbViq))"}}>
-                              Show all questions
-                            </span>
-                          </p>
-                        </div>
-                        <div className="framer-xBuWg framer-1j2zf7r" style={{"--szd5nr": "var(--token-z4ZKBbViq)", transform: "none"}} />
-                      </button>
-                    </div>
+                    <Transcript showLabel="Show all questions" hideLabel="Hide the questions">
+                      <RichText nodes={item.transcript} classes={{"p": "framer-text framer-styles-preset-1uujgho", "strong": "framer-text"}} />
+                    </Transcript>
                   </div>
                 </div>
               </div>
@@ -73,28 +60,10 @@ export default function ShowNotes({ item }) {
                 </div>
                 <div className="framer-qcgbl6" data-framer-name="Links">
                   <div className="framer-1ad0j6i-container">
-                    <a className="framer-ZPcv2 framer-Xehb0 framer-1dwmy7x framer-v-1dwmy7x framer-1cfd04m" data-border="true" data-framer-name="Default" href={item.linkedin} target="_blank" style={{"--border-bottom-width": "1px", "--border-color": "var(--token-toABmSU45)", "--border-left-width": "1px", "--border-right-width": "1px", "--border-style": "solid", "--border-top-width": "1px", backgroundColor: "var(--token-W3E87PSnA)", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
-                      <div className="framer-1iub55i" data-framer-name="Hover fill" style={{backgroundColor: "var(--token-RQKVQIJ2l)", mask: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 100%) add", WebkitMask: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 100%) add"}} />
-                      <div className="framer-vrtskd" data-framer-name="Label" data-framer-component-type="RichTextContainer" style={{"--extracted-1w3ko1f": "var(--token-KYsHHQoL6)", "--extracted-r6o4lv": "var(--token-KYsHHQoL6)", transform: "none"}}>
-                        <p className="framer-text framer-styles-preset-ot7c88" data-styles-preset="qDolFab3N" dir="auto" style={{"--framer-text-color": "var(--extracted-r6o4lv, var(--token-KYsHHQoL6))"}}>
-                          <span className="framer-text" style={{"--framer-text-color": "var(--extracted-1w3ko1f, var(--token-KYsHHQoL6))"}}>
-                            Instagram
-                          </span>
-                        </p>
-                      </div>
-                    </a>
+                    <LinkPill href={item.linkedin} label="Instagram" />
                   </div>
                   <div className="framer-13cm8qm-container">
-                    <a className="framer-ZPcv2 framer-Xehb0 framer-1dwmy7x framer-v-1dwmy7x framer-1cfd04m" data-border="true" data-framer-name="Default" style={{"--border-bottom-width": "1px", "--border-color": "var(--token-toABmSU45)", "--border-left-width": "1px", "--border-right-width": "1px", "--border-style": "solid", "--border-top-width": "1px", backgroundColor: "var(--token-W3E87PSnA)", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
-                      <div className="framer-1iub55i" data-framer-name="Hover fill" style={{backgroundColor: "var(--token-RQKVQIJ2l)", mask: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 100%) add", WebkitMask: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 100%) add"}} />
-                      <div className="framer-vrtskd" data-framer-name="Label" data-framer-component-type="RichTextContainer" style={{"--extracted-1w3ko1f": "var(--token-KYsHHQoL6)", "--extracted-r6o4lv": "var(--token-KYsHHQoL6)", transform: "none"}}>
-                        <p className="framer-text framer-styles-preset-ot7c88" data-styles-preset="qDolFab3N" dir="auto" style={{"--framer-text-color": "var(--extracted-r6o4lv, var(--token-KYsHHQoL6))"}}>
-                          <span className="framer-text" style={{"--framer-text-color": "var(--extracted-1w3ko1f, var(--token-KYsHHQoL6))"}}>
-                            WhatsApp
-                          </span>
-                        </p>
-                      </div>
-                    </a>
+                    <LinkPill href={item.spotify} label="WhatsApp" />
                   </div>
                 </div>
               </div>

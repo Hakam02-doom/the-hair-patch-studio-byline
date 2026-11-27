@@ -3,6 +3,8 @@ import { useLocation } from 'react-router-dom'
 import SiteNav from './SiteNav.jsx'
 import SiteFooter from './SiteFooter.jsx'
 import SvgSprites from './SvgSprites.jsx'
+import { useBookingFormSubmit } from './forms/useBookingFormSubmit.js'
+import { useCopyEmailButtons } from './behaviors/useCopyEmailButtons.js'
 
 function useMeta({ title, description }) {
   useEffect(() => {
@@ -27,8 +29,12 @@ function useScrollOnNavigate() {
 export default function Page({ meta, wrapperClass, wrapperStyle, mainClass, mainStyle, children }) {
   useMeta(meta)
   useScrollOnNavigate()
+  // Booking forms and Copy email buttons appear in many page files; their behaviour
+  // is delegated from here so the converted markup stays untouched.
+  const onSubmit = useBookingFormSubmit()
+  const onClick = useCopyEmailButtons()
   return (
-    <div className={wrapperClass} style={wrapperStyle}>
+    <div className={wrapperClass} style={wrapperStyle} onSubmit={onSubmit} onClick={onClick}>
       <SiteNav />
       <main className={mainClass} style={mainStyle}>
         {children}

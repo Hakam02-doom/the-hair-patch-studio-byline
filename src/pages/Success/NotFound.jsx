@@ -1,4 +1,4 @@
-import FLink from '@/components/FLink.jsx'
+import SiteButton from '@/components/pages/SiteButton.jsx'
 
 export default function NotFound() {
   return (
@@ -26,28 +26,10 @@ export default function NotFound() {
           </div>
           <div className="framer-1iag37o" data-framer-name="Buttons">
             <div className="framer-evudmz-container">
-              <FLink className="framer-N1maN framer-oqMXb framer-zozd6u framer-v-1hdjqf7 framer-t7thcq" data-framer-name="Ink" to="/journal" style={{"--border-bottom-width": "0px", "--border-color": "rgba(0, 0, 0, 0)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "0px", backgroundColor: "var(--token-KYsHHQoL6)", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
-                <div className="framer-1qra6ud" data-framer-name="Hover fill" style={{backgroundColor: "var(--token-eU23Vf5ni)", mask: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 100%) add", WebkitMask: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 100%) add"}} />
-                <div className="framer-1ckuksv" data-framer-name="Label" data-framer-component-type="RichTextContainer" style={{"--extracted-1w3ko1f": "var(--token-z4ZKBbViq)", "--extracted-r6o4lv": "var(--token-z4ZKBbViq)", transform: "none"}}>
-                  <p className="framer-text framer-styles-preset-1a4kbz2" data-styles-preset="pW9VJKkY0" dir="auto" style={{"--framer-text-color": "var(--extracted-r6o4lv, var(--token-z4ZKBbViq))"}}>
-                    <span className="framer-text" style={{"--framer-text-color": "var(--extracted-1w3ko1f, var(--token-z4ZKBbViq))"}}>
-                      Browse the journal
-                    </span>
-                  </p>
-                </div>
-              </FLink>
+              <SiteButton variant="ink" to="/journal" label="Browse the journal" />
             </div>
             <div className="framer-w672u1-container">
-              <FLink className="framer-N1maN framer-oqMXb framer-zozd6u framer-v-17zqk9 framer-t7thcq" data-framer-name="Outline" data-border="true" to="/services" style={{"--border-bottom-width": "1px", "--border-color": "var(--token-KYsHHQoL6)", "--border-left-width": "1px", "--border-right-width": "1px", "--border-style": "solid", "--border-top-width": "1px", backgroundColor: "rgba(0, 0, 0, 0)", borderBottomLeftRadius: "999px", borderBottomRightRadius: "999px", borderTopLeftRadius: "999px", borderTopRightRadius: "999px"}}>
-                <div className="framer-1qra6ud" data-framer-name="Hover fill" style={{backgroundColor: "var(--token-KYsHHQoL6)", mask: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 100%) add", WebkitMask: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 100%) add"}} />
-                <div className="framer-1ckuksv" data-framer-name="Label" data-framer-component-type="RichTextContainer" style={{"--extracted-1w3ko1f": "var(--token-KYsHHQoL6)", "--extracted-r6o4lv": "var(--token-KYsHHQoL6)", transform: "none"}}>
-                  <p className="framer-text framer-styles-preset-1a4kbz2" data-styles-preset="pW9VJKkY0" dir="auto" style={{"--framer-text-color": "var(--extracted-r6o4lv, var(--token-KYsHHQoL6))"}}>
-                    <span className="framer-text" style={{"--framer-text-color": "var(--extracted-1w3ko1f, var(--token-KYsHHQoL6))"}}>
-                      See our services
-                    </span>
-                  </p>
-                </div>
-              </FLink>
+              <SiteButton variant="outline" to="/services" label="See our services" />
             </div>
           </div>
         </div>

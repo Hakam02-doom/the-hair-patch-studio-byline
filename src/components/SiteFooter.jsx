@@ -20,7 +20,7 @@ export default function SiteFooter() {
                       </h3>
                     </div>
                     <div className="framer-49hejd-container">
-                      <button type="button" aria-label="Copy info@thehairpatchstudio.com" style={{all: "unset", boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: "10px", padding: "10px 16px", borderRadius: "999px", cursor: "pointer", background: "transparent", boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.22)", color: "#FFFFFF", outline: "none", outlineOffset: "2px", transition: "background 0.2s ease"}}>
+                      <button type="button" aria-label="Copy info@thehairpatchstudio.com" data-look="on-dark" style={{all: "unset", boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: "10px", padding: "10px 16px", borderRadius: "999px", cursor: "pointer", background: "transparent", boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.22)", color: "#FFFFFF", outline: "none", outlineOffset: "2px", transition: "background 0.2s ease"}}>
                         <span style={{fontFamily: "\"Hedvig Letters Sans\", \"Hedvig Letters Sans Placeholder\", sans-serif", fontSize: "15px", lineHeight: "1.25", letterSpacing: "-0.02em", fontWeight: "400", whiteSpace: "nowrap"}}>
                           info@thehairpatchstudio.com
                         </span>
@@ -203,7 +203,7 @@ export default function SiteFooter() {
                       </h3>
                     </div>
                     <div className="framer-49hejd-container">
-                      <button type="button" aria-label="Copy info@thehairpatchstudio.com" style={{all: "unset", boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: "10px", padding: "10px 16px", borderRadius: "999px", cursor: "pointer", background: "transparent", boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.22)", color: "#FFFFFF", outline: "none", outlineOffset: "2px", transition: "background 0.2s ease"}}>
+                      <button type="button" aria-label="Copy info@thehairpatchstudio.com" data-look="on-dark" style={{all: "unset", boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: "10px", padding: "10px 16px", borderRadius: "999px", cursor: "pointer", background: "transparent", boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.22)", color: "#FFFFFF", outline: "none", outlineOffset: "2px", transition: "background 0.2s ease"}}>
                         <span style={{fontFamily: "\"Hedvig Letters Sans\", \"Hedvig Letters Sans Placeholder\", sans-serif", fontSize: "15px", lineHeight: "1.25", letterSpacing: "-0.02em", fontWeight: "400", whiteSpace: "nowrap"}}>
                           info@thehairpatchstudio.com
                         </span>
@@ -389,7 +389,7 @@ export default function SiteFooter() {
                     </h3>
                   </div>
                   <div className="framer-49hejd-container">
-                    <button type="button" aria-label="Copy info@thehairpatchstudio.com" style={{all: "unset", boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: "10px", padding: "10px 16px", borderRadius: "999px", cursor: "pointer", background: "transparent", boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.22)", color: "#FFFFFF", outline: "none", outlineOffset: "2px", transition: "background 0.2s ease"}}>
+                    <button type="button" aria-label="Copy info@thehairpatchstudio.com" data-look="on-dark" style={{all: "unset", boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: "10px", padding: "10px 16px", borderRadius: "999px", cursor: "pointer", background: "transparent", boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.22)", color: "#FFFFFF", outline: "none", outlineOffset: "2px", transition: "background 0.2s ease"}}>
                       <span style={{fontFamily: "\"Hedvig Letters Sans\", \"Hedvig Letters Sans Placeholder\", sans-serif", fontSize: "15px", lineHeight: "1.25", letterSpacing: "-0.02em", fontWeight: "400", whiteSpace: "nowrap"}}>
                         info@thehairpatchstudio.com
                       </span>

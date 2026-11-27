@@ -1,12 +1,12 @@
 import { motion } from 'motion/react'
-import { reveal } from '@/lib/motion.js'
+import { appear } from '@/components/pages/motion.js'
 
 export default function HowAnIssueIsMade() {
   return (
     <>
       <div className="framer-i6db1f" data-framer-name="How an issue is made">
         <div className="framer-tmuvhx" data-framer-name="Container">
-          <motion.div className="framer-1g1i6f" data-framer-name="Header" {...reveal}>
+          <motion.div className="framer-1g1i6f" data-framer-name="Header" {...appear(0)}>
             <div className="framer-1n19s7" data-framer-name="Title" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
               <h2 className="framer-text framer-styles-preset-1ff8oje" data-styles-preset="pWgNsfC4a" dir="auto" style={{"--framer-text-alignment": "start", "--framer-text-color": "var(--token-E6DyLblJ4)"}}>
                 <span style={{"--framer-text-color": "var(--token-E6DyLblJ4)"}} className="framer-text">
@@ -22,7 +22,7 @@ export default function HowAnIssueIsMade() {
               </p>
             </div>
           </motion.div>
-          <motion.div className="framer-1olk724" data-framer-name="Week" {...reveal}>
+          <motion.div className="framer-1olk724" data-framer-name="Week" {...appear(0.1)}>
             <div className="ssr-variant hidden-l9r6en">
               <div className="framer-kp5g6-container">
                 <div className="framer-rL6ff framer-ksQnk framer-L1WIP framer-Xehb0 framer-nfh0kz framer-v-nfh0kz" data-framer-name="Column" style={{width: "100%"}}>

@@ -1,5 +1,5 @@
 import { motion } from 'motion/react'
-import { reveal } from '@/lib/motion.js'
+import { reveal, revealDelayed } from '@/lib/motion.js'
 
 export default function Faq() {
   return (
@@ -33,7 +33,7 @@ export default function Faq() {
                 </button>
               </div>
             </motion.div>
-            <motion.div className="framer-ibv2s9" data-framer-name="Tiles" {...reveal}>
+            <motion.div className="framer-ibv2s9" data-framer-name="Tiles" {...revealDelayed}>
               <div className="framer-1juytf6-container">
                 <div className="ssr-variant hidden-1gwsp8u">
                   <div className="framer-dgUDS framer-f2blq framer-Xehb0 framer-1wcako9 framer-v-1wcako9" data-framer-name="Default" style={{backgroundColor: "var(--token-RQKVQIJ2l)", height: "100%", width: "100%", borderBottomLeftRadius: "20px", borderBottomRightRadius: "20px", borderTopLeftRadius: "20px", borderTopRightRadius: "20px"}}>

@@ -1,19 +1,19 @@
 import { motion } from 'motion/react'
-import { reveal } from '@/lib/motion.js'
+import { appear } from '@/components/pages/motion.js'
 
 export default function MoreWaysToJoin() {
   return (
     <>
       <div className="framer-1ushb2a" data-framer-name="More ways to join">
         <div className="framer-1ngm3wq" data-framer-name="Container">
-          <motion.div className="framer-1488rri" data-framer-name="Header" {...reveal}>
+          <motion.div className="framer-1488rri" data-framer-name="Header" {...appear(0)}>
             <div className="framer-8h8lzi" data-framer-name="Title" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
               <h2 className="framer-text framer-styles-preset-1ff8oje" data-styles-preset="pWgNsfC4a" dir="auto" style={{"--framer-text-alignment": "start"}}>
                 More ways to start
               </h2>
             </div>
           </motion.div>
-          <motion.div className="framer-d8vwpo" data-framer-name="Cards" {...reveal}>
+          <motion.div className="framer-d8vwpo" data-framer-name="Cards" {...appear(0.1)}>
             <div className="framer-1lxv4f0-container">
               <div className="framer-Ycuqf framer-L1WIP framer-Xehb0 framer-16s52dc framer-v-16s52dc" data-framer-name="Default" style={{width: "100%"}}>
                 <div className="framer-1ahkfga" data-framer-name="Visual" style={{borderBottomLeftRadius: "24px", borderBottomRightRadius: "24px", borderTopLeftRadius: "24px", borderTopRightRadius: "24px"}}>

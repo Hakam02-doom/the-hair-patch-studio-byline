@@ -14,14 +14,14 @@ function render(node, classes, key) {
   const [, tag, attrs, ...kids] = node
   const children = kids.map((k, i) => render(k, classes, i))
   const className = classes[tag] || 'framer-text'
-  const props = { key, className }
+  const props = { className }
   if (tag === 'a' && attrs?.href) {
     const href = attrs.href
-    if (href.startsWith('/')) return <FLink to={href} {...props}>{children}</FLink>
-    return <a href={href} target="_blank" rel="noopener" {...props}>{children}</a>
+    if (href.startsWith('/')) return <FLink key={key} to={href} {...props}>{children}</FLink>
+    return <a key={key} href={href} target="_blank" rel="noopener" {...props}>{children}</a>
   }
   const Tag = tag
-  return <Tag {...props}>{children}</Tag>
+  return <Tag key={key} {...props}>{children}</Tag>
 }
 
 export default function RichText({ nodes, classes = {} }) {
