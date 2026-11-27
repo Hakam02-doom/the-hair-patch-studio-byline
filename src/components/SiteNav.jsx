@@ -2,6 +2,7 @@ import { useCallback, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { MotionConfig, motion } from 'motion/react'
 import FLink from '@/components/FLink.jsx'
+import BrandWordmark from '@/components/BrandWordmark.jsx'
 import BookingPopup from '@/components/forms/BookingPopup.jsx'
 import { useEscapeKey } from '@/components/behaviors/useEscapeKey.js'
 import { navTransition } from '@/lib/motion.js'
@@ -51,9 +52,7 @@ export default function SiteNav() {
                       </div>
                     </div>
                     <div className="framer-1m6wr4s" data-framer-name="Name" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                      <p className="framer-text framer-styles-preset-9b4sg5" data-styles-preset="YOibBZQgP" dir="auto">
-                        The Hair Patch Studio
-                      </p>
+                      <BrandWordmark className="hps-wordmark--nav" />
                     </div>
                   </FLink>
                 </div>
@@ -117,9 +116,7 @@ export default function SiteNav() {
                       </div>
                     </div>
                     <div className="framer-1m6wr4s" data-framer-name="Name" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                      <p className="framer-text framer-styles-preset-9b4sg5" data-styles-preset="YOibBZQgP" dir="auto">
-                        The Hair Patch Studio
-                      </p>
+                      <BrandWordmark className="hps-wordmark--nav" />
                     </div>
                   </FLink>
                 </div>
@@ -187,9 +184,7 @@ export default function SiteNav() {
                     </div>
                   </div>
                   <div className="framer-1m6wr4s" data-framer-name="Name" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
-                    <p className="framer-text framer-styles-preset-9b4sg5" data-styles-preset="YOibBZQgP" dir="auto">
-                      The Hair Patch Studio
-                    </p>
+                    <BrandWordmark className="hps-wordmark--nav" />
                   </div>
                 </FLink>
               </div>

@@ -172,3 +172,11 @@ button:is([aria-label^="Copy "], [data-copied]):focus-visible {
 .hps-icon-instagram {
   --hps-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.5'%3E%3Crect x='1.25' y='1.25' width='13.5' height='13.5' rx='4'/%3E%3Ccircle cx='8' cy='8' r='3.1'/%3E%3Ccircle cx='12' cy='4' r='.6' fill='black' stroke='none'/%3E%3C/svg%3E");
 }
+
+/* The studio's wordmark in place of the template's typeset name */
+.hps-wordmark { display: block; width: auto; max-width: 100%; user-select: none; }
+.hps-wordmark--nav { height: 26px; }
+/* Footer: logo mark + wordmark, centred in the footer and never wider than it */
+.framer-0TStq .hps-footer-wordmark { place-content: center; justify-content: center; }
+.hps-wordmark--footer { flex: 0 1 auto; min-width: 0; height: auto; width: min(100%, 860px); }
+@media (max-width: 809.98px) { .hps-wordmark--nav { height: 22px; } }

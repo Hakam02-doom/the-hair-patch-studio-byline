@@ -1,3 +1,4 @@
+import BrandWordmark from '@/components/BrandWordmark.jsx'
 import FLink from '@/components/FLink.jsx'
 
 export default function SiteFooter() {
@@ -135,19 +136,13 @@ export default function SiteFooter() {
                     </div>
                   </div>
                 </div>
-                <div className="framer-1h8xd15" data-framer-name="Wordmark">
+                <div className="framer-1h8xd15 hps-footer-wordmark" data-framer-name="Wordmark">
                   <div data-framer-component-type="SVG" data-framer-name="Mark" className="framer-nrv7xz" aria-hidden="true" style={{imageRendering: "pixelated", flexShrink: "0", fill: "rgba(0,0,0,1)", color: "rgba(0,0,0,1)"}}>
                     <div className="svgContainer" style={{width: "100%", height: "100%", aspectRatio: "inherit"}}>
                       <img src="/img/hps-mark.png" alt="" style={{width: "100%", height: "100%"}} draggable="false" />
                     </div>
                   </div>
-                  <svg className="framer-11jb0ez" data-framer-name="Name" data-framer-component-type="RichTextContainer" viewBox="0 0 869.64 116" style={{"--extracted-r6o4lv": "var(--token-C8iq1r8Jl, rgb(201, 203, 209))", transform: "none"}}>
-                    <foreignObject width="100%" height="100%" className="framer-fit-text" transform="scale(1)" style={{overflow: "visible", transformOrigin: "center center"}}>
-                      <p dir="auto" className="framer-text" style={{"--font-selector": "R0Y7SGVkdmlnIExldHRlcnMgU2VyaWYtcmVndWxhcg==", "--framer-font-family": "\"Hedvig Letters Serif\", \"Hedvig Letters Serif Placeholder\", serif", "--framer-font-open-type-features": "'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on", "--framer-font-size": "116px", "--framer-letter-spacing": "-0.04em", "--framer-line-height": "1em", "--framer-text-color": "var(--extracted-r6o4lv, var(--token-C8iq1r8Jl, rgb(201, 203, 209)))"}}>
-                        The Hair Patch Studio
-                      </p>
-                    </foreignObject>
-                  </svg>
+                  <BrandWordmark light className="hps-wordmark--footer" />
                 </div>
                 <div className="framer-95t9gt" data-border="true" data-framer-name="Bottom" style={{"--border-bottom-width": "0px", "--border-color": "var(--token-r1PAnIpER)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "1px"}}>
                   <div className="framer-1t58zqv" data-framer-name="Copyright" data-framer-component-type="RichTextContainer" style={{"--extracted-1w3ko1f": "rgba(255,255,255,0.55)", "--extracted-r6o4lv": "rgba(255,255,255,0.55)", transform: "none"}}>
@@ -318,19 +313,13 @@ export default function SiteFooter() {
                     </div>
                   </div>
                 </div>
-                <div className="framer-1h8xd15" data-framer-name="Wordmark">
+                <div className="framer-1h8xd15 hps-footer-wordmark" data-framer-name="Wordmark">
                   <div data-framer-component-type="SVG" data-framer-name="Mark" className="framer-nrv7xz" aria-hidden="true" style={{imageRendering: "pixelated", flexShrink: "0", fill: "rgba(0,0,0,1)", color: "rgba(0,0,0,1)"}}>
                     <div className="svgContainer" style={{width: "100%", height: "100%", aspectRatio: "inherit"}}>
                       <img src="/img/hps-mark.png" alt="" style={{width: "100%", height: "100%"}} draggable="false" />
                     </div>
                   </div>
-                  <svg className="framer-11jb0ez" data-framer-name="Name" data-framer-component-type="RichTextContainer" viewBox="0 0 539.88 72" style={{"--extracted-r6o4lv": "var(--token-C8iq1r8Jl, rgb(201, 203, 209))", transform: "none"}}>
-                    <foreignObject width="100%" height="100%" className="framer-fit-text" transform="scale(1)" style={{overflow: "visible", transformOrigin: "center center"}}>
-                      <p dir="auto" className="framer-text" style={{"--font-selector": "R0Y7SGVkdmlnIExldHRlcnMgU2VyaWYtcmVndWxhcg==", "--framer-font-family": "\"Hedvig Letters Serif\", \"Hedvig Letters Serif Placeholder\", serif", "--framer-font-open-type-features": "'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on", "--framer-font-size": "72px", "--framer-letter-spacing": "-0.04em", "--framer-line-height": "1em", "--framer-text-color": "var(--extracted-r6o4lv, var(--token-C8iq1r8Jl, rgb(201, 203, 209)))"}}>
-                        The Hair Patch Studio
-                      </p>
-                    </foreignObject>
-                  </svg>
+                  <BrandWordmark light className="hps-wordmark--footer" />
                 </div>
                 <div className="framer-95t9gt" data-border="true" data-framer-name="Bottom" style={{"--border-bottom-width": "0px", "--border-color": "var(--token-r1PAnIpER)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "1px"}}>
                   <div className="framer-1t58zqv" data-framer-name="Copyright" data-framer-component-type="RichTextContainer" style={{"--extracted-1w3ko1f": "rgba(255,255,255,0.55)", "--extracted-r6o4lv": "rgba(255,255,255,0.55)", transform: "none"}}>
@@ -504,19 +493,13 @@ export default function SiteFooter() {
                   </div>
                 </div>
               </div>
-              <div className="framer-1h8xd15" data-framer-name="Wordmark">
+              <div className="framer-1h8xd15 hps-footer-wordmark" data-framer-name="Wordmark">
                 <div data-framer-component-type="SVG" data-framer-name="Mark" className="framer-nrv7xz" aria-hidden="true" style={{imageRendering: "pixelated", flexShrink: "0", fill: "rgba(0,0,0,1)", color: "rgba(0,0,0,1)"}}>
                   <div className="svgContainer" style={{width: "100%", height: "100%", aspectRatio: "inherit"}}>
                     <img src="/img/hps-mark.png" alt="" style={{width: "100%", height: "100%"}} draggable="false" />
                   </div>
                 </div>
-                <svg className="framer-11jb0ez" data-framer-name="Name" data-framer-component-type="RichTextContainer" viewBox="0 0 299.6 40" style={{"--extracted-r6o4lv": "var(--token-C8iq1r8Jl, rgb(201, 203, 209))", transform: "none"}}>
-                  <foreignObject width="100%" height="100%" className="framer-fit-text" transform="scale(1)" style={{overflow: "visible", transformOrigin: "center center"}}>
-                    <p dir="auto" className="framer-text" style={{"--font-selector": "R0Y7SGVkdmlnIExldHRlcnMgU2VyaWYtcmVndWxhcg==", "--framer-font-family": "\"Hedvig Letters Serif\", \"Hedvig Letters Serif Placeholder\", serif", "--framer-font-open-type-features": "'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on", "--framer-font-size": "40px", "--framer-letter-spacing": "-0.04em", "--framer-line-height": "1em", "--framer-text-color": "var(--extracted-r6o4lv, var(--token-C8iq1r8Jl, rgb(201, 203, 209)))"}}>
-                      The Hair Patch Studio
-                    </p>
-                  </foreignObject>
-                </svg>
+                <BrandWordmark light className="hps-wordmark--footer" />
               </div>
               <div className="framer-95t9gt" data-border="true" data-framer-name="Bottom" style={{"--border-bottom-width": "0px", "--border-color": "var(--token-r1PAnIpER)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "1px"}}>
                 <div className="framer-1t58zqv" data-framer-name="Copyright" data-framer-component-type="RichTextContainer" style={{"--extracted-1w3ko1f": "rgba(255,255,255,0.55)", "--extracted-r6o4lv": "rgba(255,255,255,0.55)", transform: "none"}}>
