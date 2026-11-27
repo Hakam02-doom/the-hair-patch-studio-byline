@@ -137,11 +137,6 @@ export default function SiteFooter() {
                   </div>
                 </div>
                 <div className="framer-1h8xd15 hps-footer-wordmark" data-framer-name="Wordmark">
-                  <div data-framer-component-type="SVG" data-framer-name="Mark" className="framer-nrv7xz" aria-hidden="true" style={{imageRendering: "pixelated", flexShrink: "0", fill: "rgba(0,0,0,1)", color: "rgba(0,0,0,1)"}}>
-                    <div className="svgContainer" style={{width: "100%", height: "100%", aspectRatio: "inherit"}}>
-                      <img src="/img/hps-mark.png" alt="" style={{width: "100%", height: "100%"}} draggable="false" />
-                    </div>
-                  </div>
                   <BrandWordmark light className="hps-wordmark--footer" />
                 </div>
                 <div className="framer-95t9gt" data-border="true" data-framer-name="Bottom" style={{"--border-bottom-width": "0px", "--border-color": "var(--token-r1PAnIpER)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "1px"}}>
@@ -314,11 +309,6 @@ export default function SiteFooter() {
                   </div>
                 </div>
                 <div className="framer-1h8xd15 hps-footer-wordmark" data-framer-name="Wordmark">
-                  <div data-framer-component-type="SVG" data-framer-name="Mark" className="framer-nrv7xz" aria-hidden="true" style={{imageRendering: "pixelated", flexShrink: "0", fill: "rgba(0,0,0,1)", color: "rgba(0,0,0,1)"}}>
-                    <div className="svgContainer" style={{width: "100%", height: "100%", aspectRatio: "inherit"}}>
-                      <img src="/img/hps-mark.png" alt="" style={{width: "100%", height: "100%"}} draggable="false" />
-                    </div>
-                  </div>
                   <BrandWordmark light className="hps-wordmark--footer" />
                 </div>
                 <div className="framer-95t9gt" data-border="true" data-framer-name="Bottom" style={{"--border-bottom-width": "0px", "--border-color": "var(--token-r1PAnIpER)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "1px"}}>
@@ -494,11 +484,6 @@ export default function SiteFooter() {
                 </div>
               </div>
               <div className="framer-1h8xd15 hps-footer-wordmark" data-framer-name="Wordmark">
-                <div data-framer-component-type="SVG" data-framer-name="Mark" className="framer-nrv7xz" aria-hidden="true" style={{imageRendering: "pixelated", flexShrink: "0", fill: "rgba(0,0,0,1)", color: "rgba(0,0,0,1)"}}>
-                  <div className="svgContainer" style={{width: "100%", height: "100%", aspectRatio: "inherit"}}>
-                    <img src="/img/hps-mark.png" alt="" style={{width: "100%", height: "100%"}} draggable="false" />
-                  </div>
-                </div>
                 <BrandWordmark light className="hps-wordmark--footer" />
               </div>
               <div className="framer-95t9gt" data-border="true" data-framer-name="Bottom" style={{"--border-bottom-width": "0px", "--border-color": "var(--token-r1PAnIpER)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "1px"}}>

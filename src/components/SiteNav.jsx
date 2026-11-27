@@ -46,11 +46,6 @@ export default function SiteNav() {
               <div className="framer-1gdot0l" data-framer-name="Bar">
                 <div className="framer-pxeaqp-container">
                   <FLink className="framer-fSSzF framer-OSjeb framer-1kp01np framer-v-1kp01np framer-bqqwnx" data-framer-name="On light" to="/" style={{backgroundColor: "rgb(255, 255, 255)"}}>
-                    <div data-framer-component-type="SVG" data-framer-name="Mark" className="framer-6nrd0p" aria-hidden="true" style={{imageRendering: "pixelated", flexShrink: "0", fill: "rgba(0,0,0,1)", color: "rgba(0,0,0,1)"}}>
-                      <div className="svgContainer" style={{width: "100%", height: "100%", aspectRatio: "inherit"}}>
-                        <img src="/img/hps-mark.png" alt="" style={{width: "100%", height: "100%"}} draggable="false" />
-                      </div>
-                    </div>
                     <div className="framer-1m6wr4s" data-framer-name="Name" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
                       <BrandWordmark className="hps-wordmark--nav" />
                     </div>
@@ -110,11 +105,6 @@ export default function SiteNav() {
               <div className="framer-1gdot0l" data-framer-name="Bar">
                 <div className="framer-pxeaqp-container">
                   <FLink className="framer-fSSzF framer-OSjeb framer-1kp01np framer-v-1kp01np framer-bqqwnx" data-framer-name="On light" to="/" style={{backgroundColor: "rgb(255, 255, 255)"}}>
-                    <div data-framer-component-type="SVG" data-framer-name="Mark" className="framer-6nrd0p" aria-hidden="true" style={{imageRendering: "pixelated", flexShrink: "0", fill: "rgba(0,0,0,1)", color: "rgba(0,0,0,1)"}}>
-                      <div className="svgContainer" style={{width: "100%", height: "100%", aspectRatio: "inherit"}}>
-                        <img src="/img/hps-mark.png" alt="" style={{width: "100%", height: "100%"}} draggable="false" />
-                      </div>
-                    </div>
                     <div className="framer-1m6wr4s" data-framer-name="Name" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
                       <BrandWordmark className="hps-wordmark--nav" />
                     </div>
@@ -178,11 +168,6 @@ export default function SiteNav() {
             <motion.div layout className="framer-1gdot0l" data-framer-name="Bar">
               <div className="framer-pxeaqp-container">
                 <FLink className="framer-fSSzF framer-OSjeb framer-1kp01np framer-v-1kp01np framer-bqqwnx" data-framer-name="On light" to="/" style={{backgroundColor: "rgb(255, 255, 255)"}}>
-                  <div data-framer-component-type="SVG" data-framer-name="Mark" className="framer-6nrd0p" aria-hidden="true" style={{imageRendering: "pixelated", flexShrink: "0", fill: "rgba(0,0,0,1)", color: "rgba(0,0,0,1)"}}>
-                    <div className="svgContainer" style={{width: "100%", height: "100%", aspectRatio: "inherit"}}>
-                      <img src="/img/hps-mark.png" alt="" style={{width: "100%", height: "100%"}} draggable="false" />
-                    </div>
-                  </div>
                   <div className="framer-1m6wr4s" data-framer-name="Name" data-framer-component-type="RichTextContainer" style={{transform: "none"}}>
                     <BrandWordmark className="hps-wordmark--nav" />
                   </div>
