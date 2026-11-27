@@ -6,7 +6,7 @@ import Issues from './Issues.jsx'
 import FinalCall from './FinalCall.jsx'
 import { resolveTopic } from './topics.js'
 
-const META = { title: "Library | The Hair Patch Studio", description: "Every Hair Patch Studio guide, newest first." }
+const META = { title: "Journal | The Hair Patch Studio", description: "Every Hair Patch Studio guide, newest first." }
 
 export default function JournalPage() {
   // The selected topic lives in the URL (?topic=Aftercare), like Framer's query-param variable.

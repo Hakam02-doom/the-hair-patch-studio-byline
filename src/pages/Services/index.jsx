@@ -5,7 +5,7 @@ import LatestEpisode from './LatestEpisode.jsx'
 import AllEpisodes from './AllEpisodes.jsx'
 import FinalCall from './FinalCall.jsx'
 
-const META = { title: "Podcast | The Hair Patch Studio", description: "Seven non-surgical hair services, each with a free consultation." }
+const META = { title: "Services | The Hair Patch Studio", description: "Seven non-surgical hair services, each with a free consultation." }
 
 export default function ServicesPage() {
   return (

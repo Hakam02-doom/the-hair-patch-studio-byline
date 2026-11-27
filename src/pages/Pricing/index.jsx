@@ -5,7 +5,7 @@ import ReaderWall from './ReaderWall.jsx'
 import BillingQuestions from './BillingQuestions.jsx'
 import FinalCall from './FinalCall.jsx'
 
-const META = { title: "Membership | The Hair Patch Studio", description: "Your consultation is always free. Systems and maintenance are quoted after we meet." }
+const META = { title: "Pricing | The Hair Patch Studio", description: "Your consultation is always free. Systems and maintenance are quoted after we meet." }
 
 export default function PricingPage() {
   return (

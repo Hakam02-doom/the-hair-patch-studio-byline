@@ -3,7 +3,7 @@ import MotionScope from '@/components/pages/MotionScope.jsx'
 import NotFound from './NotFound.jsx'
 import StartWithThese from './StartWithThese.jsx'
 
-const META = { title: "You're on the list | The Hair Patch Studio", description: "Thanks for getting in touch. We will reply within a day." }
+const META = { title: "Thank you | The Hair Patch Studio", description: "Thanks for getting in touch. We will reply within a day." }
 
 export default function SuccessPage() {
   return (
