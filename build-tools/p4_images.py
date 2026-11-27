@@ -10,7 +10,7 @@ GF = os.path.join(P4, 'cdn/fonts.gstatic.com/s')
 ASSETS = os.path.join(P4, 'cdn/framerusercontent.com/assets')
 SERIF = os.path.join(GF, 'hedviglettersserif/v7', os.listdir(os.path.join(GF, 'hedviglettersserif/v7'))[0])
 SANS = os.path.join(GF, 'hedvigletterssans/v5', os.listdir(os.path.join(GF, 'hedvigletterssans/v5'))[0])
-ORANGE = (236, 102, 54); INK = (20, 20, 20); CREAM = (247, 247, 245); WHITE = (255, 255, 255)
+ORANGE = (255, 90, 31); INK = (20, 20, 20); CREAM = (247, 247, 245); WHITE = (255, 255, 255)
 names = {}
 
 def orig_size(h): return Image.open(os.path.join(CDNIMG, h)).size
@@ -145,7 +145,7 @@ def base_panel():
     im.paste(Image.new('RGBA', (1200, 840), (*CREAM, 255)), (0, 0), m); return im, m
 def card_layer(w, h, fill, radius=44):
     c = Image.new('RGBA', (w, h), (0, 0, 0, 0)); ImageDraw.Draw(c).rounded_rectangle((0, 0, w - 1, h - 1), radius, fill=fill); return c
-def place(panel, mask, card, angle, center, shadow=(236, 102, 54, 60)):
+def place(panel, mask, card, angle, center, shadow=(255, 90, 31, 60)):
     rc = card.rotate(angle, expand=True, resample=Image.BICUBIC)
     sh = Image.new('RGBA', rc.size, shadow); sh.putalpha(rc.split()[3].point(lambda a: int(a * shadow[3] / 255)))
     sh = sh.filter(ImageFilter.GaussianBlur(40))
